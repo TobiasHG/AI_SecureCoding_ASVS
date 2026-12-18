@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AI_SecureCoding_ASVS.Tests/AI_SecureCoding_ASVS.Tests.csproj" />
+  <Project Path="AI_SecureCoding_ASVS/AI_SecureCoding_ASVS.csproj" />
+</Solution>

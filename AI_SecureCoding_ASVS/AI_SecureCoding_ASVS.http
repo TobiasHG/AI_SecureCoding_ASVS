@@ -1,0 +1,6 @@
+@AI_SecureCoding_ASVS_HostAddress = http://localhost:5173
+
+GET {{AI_SecureCoding_ASVS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
